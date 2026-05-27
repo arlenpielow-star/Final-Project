@@ -1,0 +1,86 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\arlen.pielow\\Lets A Go!\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{23A3409A-119D-9C19-D74D-524463C087E5}|Assembly-CSharp.csproj|C:\\Users\\arlen.pielow\\Lets A Go!\\assets\\scripts\\player shooting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23A3409A-119D-9C19-D74D-524463C087E5}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\player shooting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23A3409A-119D-9C19-D74D-524463C087E5}|Assembly-CSharp.csproj|c:\\users\\arlen.pielow\\lets a go!\\assets\\scripts\\camera controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23A3409A-119D-9C19-D74D-524463C087E5}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\camera controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23A3409A-119D-9C19-D74D-524463C087E5}|Assembly-CSharp.csproj|C:\\Users\\arlen.pielow\\Lets A Go!\\assets\\scripts\\enemy health.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23A3409A-119D-9C19-D74D-524463C087E5}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemy health.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23A3409A-119D-9C19-D74D-524463C087E5}|Assembly-CSharp.csproj|C:\\Users\\arlen.pielow\\Lets A Go!\\assets\\scripts\\bullet damage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23A3409A-119D-9C19-D74D-524463C087E5}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\bullet damage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Camera Controller.cs",
+              "DocumentMoniker": "C:\\Users\\arlen.pielow\\Lets A Go!\\Assets\\Scripts\\Camera Controller.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Camera Controller.cs",
+              "ToolTip": "C:\\Users\\arlen.pielow\\Lets A Go!\\Assets\\Scripts\\Camera Controller.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Camera Controller.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T13:20:23.872Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Player Shooting.cs",
+              "DocumentMoniker": "C:\\Users\\arlen.pielow\\Lets A Go!\\Assets\\Scripts\\Player Shooting.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Player Shooting.cs",
+              "ToolTip": "C:\\Users\\arlen.pielow\\Lets A Go!\\Assets\\Scripts\\Player Shooting.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Player Shooting.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T14:12:52.358Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Bullet Damage.cs",
+              "DocumentMoniker": "C:\\Users\\arlen.pielow\\Lets A Go!\\Assets\\Scripts\\Bullet Damage.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Bullet Damage.cs",
+              "ToolTip": "C:\\Users\\arlen.pielow\\Lets A Go!\\Assets\\Scripts\\Bullet Damage.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Bullet Damage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T14:06:38.524Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Enemy Health.cs",
+              "DocumentMoniker": "C:\\Users\\arlen.pielow\\Lets A Go!\\Assets\\Scripts\\Enemy Health.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Enemy Health.cs",
+              "ToolTip": "C:\\Users\\arlen.pielow\\Lets A Go!\\Assets\\Scripts\\Enemy Health.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Enemy Health.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAgwDIAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T13:13:43.156Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
